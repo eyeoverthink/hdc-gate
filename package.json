@@ -1,0 +1,37 @@
+{
+  "name": "@eyeoverthink/hdc-gate",
+  "version": "1.0.0",
+  "description": "Zero-dependency hyperdimensional computing: deterministic binary hypervectors, XOR binding, majority bundling, Hamming similarity, n-gram text encoding, few-shot classification with honest confidence margins",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "hdc",
+    "hyperdimensional-computing",
+    "vector-symbolic-architecture",
+    "xor",
+    "hamming",
+    "few-shot",
+    "zero-dependency",
+    "offline",
+    "classification",
+    "routing",
+    "sva"
+  ],
+  "author": "Vaughn Scott <eyeoverthink@gmail.com>",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.mjs",
+    "test.mjs",
+    "README.md",
+    "LICENSE"
+  ]
+}
